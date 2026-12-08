@@ -1,0 +1,20 @@
+{
+  "name": "pytest_run_parallel",
+  "package": "pytest-run-parallel",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_run_parallel — مكتبة pytest_run_parallel للغة APL للغة APL",
+  "description": "مكتبة pytest_run_parallel للغة APL. كلمات عربية للغة APL تلف حزمة pytest_run_parallel.",
+  "entry": "pytest_run_parallel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-run-parallel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_run_parallel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_run_parallel"
+}
