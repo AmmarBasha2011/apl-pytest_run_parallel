@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pytest_run_parallel للغة APL
 
 مكتبة pytest_run_parallel للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_run_parallel`.
